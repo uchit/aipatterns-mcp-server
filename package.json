@@ -1,0 +1,46 @@
+{
+  "name": "aipatterns-mcp-server",
+  "version": "1.1.0",
+  "mcpName": "io.github.uchit/aipatterns-mcp-server",
+  "description": "MCP server for aipatterns.com.au — search 138 AU enterprise AI patterns, get sector benchmarks, incidents, and regulatory changes via Claude, Cursor, or any MCP client.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "aipatterns-mcp-server": "index.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node index.js",
+    "dev": "tsx index.ts"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-patterns",
+    "australia",
+    "enterprise-ai",
+    "claude",
+    "governance",
+    "regulatory"
+  ],
+  "author": "uchit",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/uchit/aipatterns-mcp-server"
+  },
+  "homepage": "https://aipatterns.com.au",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "tsx": "^4.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
